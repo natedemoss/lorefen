@@ -2,6 +2,8 @@
 
 **Adaptive inference for AI applications** · Founding thesis · December 2026
 
+[Read the founding thesis (PDF)](Lorefen-Thesis.pdf)
+
 How much should an AI application spend to get one task right?
 
 I started Lorefen with a small compute budget. That made me look closely at the price of every model call. But a cheap answer that triggers a retry, a second model, and a manual review can be the most expensive way to finish a job.
